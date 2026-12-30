@@ -1,0 +1,20 @@
+# macOS and editors
+.DS_Store
+._*
+.vscode/
+.idea/
+
+# made by the build and the tests
+build/
+__pycache__/
+*.pyc
+
+# a website's own data: roll books and hashed codes. Never publish these
+rollbook-data/
+website/roll/data/
+
+# personal routes and secrets
+*.gpx
+*.kml
+*.kmz
+.env

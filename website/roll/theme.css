@@ -1,0 +1,53 @@
+/* Colours and type over the editor's own layout (style.css). The roll and the tulips stay
+   black on white paper: that is what the reader shows. */
+:root {
+  --bench: #0a1220; --plate: #14263f; --edge: #3d5679; --ink: #e8eef7; --soft: #93a4bd; --stop: #ff9a9a;
+  --cyan: #29c5e8; --brand: #2f5fa0; --line: rgba(147, 164, 189, .22);
+  font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  color-scheme: dark;
+}
+h1, h2, button, .button, .top input, .books strong, .key { font-family: 'Chakra Petch', 'Trebuchet MS', sans-serif; }
+h1, h2, .top input, .books strong, .key { font-weight: 600; }
+:focus-visible { outline-color: var(--cyan); }
+a { color: var(--cyan); }
+
+.brand { display: inline-flex; align-items: center; gap: 11px; color: #f7f4ea; text-decoration: none; }
+.brand svg { width: 32px; height: 32px; flex: none; }
+.brand span { font: 600 19px/1.1 'Chakra Petch', sans-serif; }
+.page > .brand { margin-bottom: 34px; }
+.signin > .brand { margin-bottom: 10px; }
+
+button, .button { border-color: rgba(41, 197, 232, .35); background: rgba(41, 197, 232, .07); padding-block: 8px; }
+button:hover, .button:hover { background: rgba(41, 197, 232, .16); border-color: var(--cyan); }
+a.button { color: var(--ink); }
+button.main { background: linear-gradient(135deg, #29c5e8, #3f7cc4); border-color: transparent; color: #04121b; }
+button.main:hover { background: linear-gradient(135deg, #5bd6f1, #5a93d6); }
+button.danger { color: var(--stop); border-color: rgba(255, 154, 154, .4); background: none; }
+input:not([type=checkbox]), select, textarea { background-color: #060d18; padding-block: 8px; }
+input:focus, select:focus, textarea:focus { border-color: var(--cyan); }
+option { background: #0f1b2e; }
+label.tick input { accent-color: var(--cyan); }
+
+.books { background: rgba(255, 255, 255, .035); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; }
+.books li { border-bottom: 1px solid var(--line); }
+.books a:hover strong { background: none; color: var(--cyan); }
+.key { background: #fff; color: #0a1220; border-radius: 4px; padding-block: 8px; }
+
+.top { background: #0f1b2e; border-bottom-color: var(--line); }
+.roller { box-shadow: 0 0 0 1px #050a12; }
+.roll { color: #000; }
+.roll .add { color: #0a1220; background: #fff; border-color: #0a1220; }
+.roll .add:hover { background: var(--marker); }
+.roll button.row:hover { background: #e9f8fc; }
+.roll button.row[aria-current=true] { background: var(--marker); }
+.thumbs button { background: #fff; border-color: #fff; }
+.thumbs button:hover { background: var(--marker); border-color: var(--marker); }
+.draw { background: #fff; border-color: #fff; }
+.seg span { background: #060d18; padding-block: 8px; }
+.seg input:checked + span, .tools button[aria-pressed=true] { background: var(--cyan); border-color: var(--cyan); color: #04121b; }
+dialog { border-color: var(--edge); background: #0f1b2e; }
+dialog::backdrop { background: rgb(3 8 16 / .7); }
+#toast { background: #1e3a63; border: 1px solid var(--cyan); }
+#toast button:hover { background: none; }
+.books .tag { color: var(--cyan); }
+.code output { font-family: 'Chakra Petch', sans-serif; font-weight: 600; color: #ffe833; }

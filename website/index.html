@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>eReader Roll Book: rally roll books for e-readers</title>
+<meta name="description" content="Make a rally roll book in the browser, or turn a GPX or KML file into one, then roll through it on an e-reader. Share it with a six-digit code.">
+<meta property="og:title" content="eReader Roll Book">
+<meta property="og:description" content="Make the roll book in a browser. Roll it on an e-reader.">
+<link rel="icon" href="img/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<header class="wrap top">
+  <a class="brand" href="./"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="12" fill="#ffe833"/><path d="M24 48V28H42" fill="none" stroke="#0a1220" stroke-width="7"/><circle cx="24" cy="48" r="7" fill="#0a1220"/><path d="M40 15 56 28 40 41z" fill="#0a1220"/></svg><span>eReader Roll Book</span></a>
+  <nav><a href="#how">How it works</a><a href="#sharing">Sharing</a><a href="#readers">Readers</a><a href="#privacy">Privacy</a></nav>
+  <a class="btn" href="roll/">Sign in</a>
+</header>
+
+<main>
+<section class="wrap hero">
+  <div>
+    <h1>The rally roll book on your e-reader</h1>
+    <p class="lede">Draw the tulips and enter the distances in a browser, or start from a GPX or KML file. On the bike, roll through it one instruction at a time, with a button, a tap or a swipe.</p>
+    <div class="row"><a class="btn main" href="roll/">Sign in to make one</a><a class="btn" href="#how">See how it works</a></div>
+  </div>
+  <div class="reader" id="demo">
+    <div class="reader-body"><div class="reader-screen"><img src="img/reader.png" width="480" height="800"
+      alt="A reader showing five instructions: distances on the left, tulips in the middle, notes on the right, the current one in a thick frame"></div></div>
+    <div class="reader-keys" hidden><button class="btn" type="button" data-roll="-1">Back</button><button class="btn main" type="button" data-roll="1">Roll forward</button></div>
+  </div>
+</section>
+
+<section class="wrap">
+  <figure><img src="img/editor.png" width="1700" height="1063" loading="lazy"
+    alt="The editor: the roll on the left with one instruction highlighted in yellow, its tulip and details on the right">
+    <figcaption>The editor shows the roll as the reader will.</figcaption></figure>
+</section>
+
+<section class="wrap" id="how">
+  <h2>Make it, get it, roll it</h2>
+  <ol class="steps">
+    <li><h3>Make the book</h3><p>Start from 22 ready-made junctions, bend the lines, and add houses, gates and fords. Or import a GPX or KML file: its waypoints and turns become instructions for you to check.</p></li>
+    <li><h3>Get it on the reader</h3><p>The reader fetches your roll books over Wi-Fi and says when the website has a newer version. Without Wi-Fi, copy the file by USB.</p></li>
+    <li><h3>Roll it on the ride</h3><p>The next instruction sits in a thick frame, with the last one above it. No signal needed. Took a wrong turn? Jump to your odometer reading.</p></li>
+  </ol>
+  <dl class="facts">
+    <div><dt>Large numbers</dt><dd>Total distance in block digits, with the distance since the last instruction boxed below.</dd></div>
+    <div><dt>Rally details</dt><dd>CAP headings, one to three danger marks, speed limits and where they end, fuel, checkpoints and time controls.</dd></div>
+    <div><dt>Odometer resets</dt><dd>Mark where the trip goes back to zero, and later distances count from there.</dd></div>
+    <div><dt>What it does not do</dt><dd>There is no GPS and no distance counting. Your odometer does that, and you roll by hand, as with paper.</dd></div>
+  </dl>
+</section>
+
+<section class="wrap split" id="sharing">
+  <div><h2>Share a roll book with six digits</h2>
+    <p>Each roll book you share gets two codes. Give out the one that fits, and take them back whenever you like.</p>
+    <p>Anyone you share with can clone the roll book and change their own copy. Yours stays as it is.</p></div>
+  <div class="codes" aria-label="Example share codes">
+    <div><strong>Read only</strong><span>See it, download it, clone it</span><b>204 817</b></div>
+    <div><strong>Read and write</strong><span>Change it together with you</span><b>593 046</b></div>
+  </div>
+</section>
+
+<section class="wrap split" id="readers">
+  <div><h2>Readers</h2><p>The app on the reader gets your roll books and gives you the code you sign in with here.</p></div>
+  <ul class="devices"><li><strong>Xteink X4 Pro</strong><span>In testing</span></li></ul>
+</section>
+
+<section class="wrap split" id="privacy">
+  <div><h2>No private data</h2><p>There is no sign-up form, because there is nothing about you to ask.</p></div>
+  <ul class="plain">
+    <li>You sign in with a 12-character code from your reader. No name, email or password.</li>
+    <li>The website keeps your roll books and a scrambled form of your code.</li>
+    <li>A GPX or KML file is read in your browser. The file itself is never uploaded.</li>
+    <li>If you ask for street names, the website looks up the places of your turns on OpenStreetMap. It does not pass on who asked.</li>
+    <li>One cookie keeps you signed in. There are no ads, no trackers, and nothing is loaded from other companies.</li>
+    <li>To stop people guessing codes, the website counts wrong tries against a scrambled form of the network address.</li>
+  </ul>
+</section>
+</main>
+
+<footer class="wrap"><span>eReader Roll Book</span><span>An independent app, not affiliated with or endorsed by any reader maker.</span></footer>
+<script type="module" src="demo.js"></script>
+</body>
+</html>

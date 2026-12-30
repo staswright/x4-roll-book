@@ -1,0 +1,15 @@
+{
+  "app_id": "rollbook",
+  "display_name": "eReader Roll Book",
+  "version": "0.3.2",
+  "author": "eReader Roll Book",
+  "description": "Rally roll books: get them from your roll book website over Wi-Fi, then roll through them offline with the side buttons or a tap.",
+  "entry": "index.lua",
+  "api": "2.26",
+  "permissions": [
+    "net"
+  ],
+  "display": {
+    "orientation": "portrait"
+  }
+}

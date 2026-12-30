@@ -1,0 +1,6 @@
+DirectoryIndex index.html
+# lets the reader app use the plain address of the website; the editor has its own rules in roll/
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteRule ^reader/(.*)$ roll/api.php?_path=reader/$1 [QSA,L]
+</IfModule>
